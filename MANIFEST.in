@@ -1,0 +1,21 @@
+include MANIFEST.in
+include requirements.txt
+include README.md
+include license.txt
+include SETUP.md
+include FEATURES.md
+include ARCHITECTURE.md
+recursive-include pets_store *.py
+recursive-include pets_store *.json
+recursive-include pets_store *.js
+recursive-include pets_store *.css
+recursive-include pets_store *.html
+recursive-include pets_store *.svg
+recursive-include pets_store *.png
+recursive-include pets_store *.jpg
+recursive-include pets_store *.jpeg
+recursive-include pets_store *.gif
+recursive-include pets_store *.md
+recursive-include pets_store *.txt
+recursive-exclude pets_store *.pyc
+recursive-exclude pets_store __pycache__
